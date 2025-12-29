@@ -14,7 +14,7 @@
         <java.version>1.8</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <azure.functions.maven.plugin.version>1.19.0</azure.functions.maven.plugin.version>
-        <azure.functions.java.library.version>2.0.1</azure.functions.java.library.version>
+        <azure.functions.java.library.version>2.2.0</azure.functions.java.library.version>
         <functionAppName>azure-functions-sample</functionAppName>
         <functionAppRegion>westus</functionAppRegion>
         <stagingDirectory>${project.build.directory}/azure-functions/${functionAppName}</stagingDirectory>
